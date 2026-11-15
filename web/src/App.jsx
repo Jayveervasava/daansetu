@@ -11,7 +11,7 @@ import { CHAIN, CONTRACT_ADDRESS } from "./lib/chain";
 
 function ScrollTop() {
   const { pathname } = useLocation();
-  useEffect(() => window.scrollTo(0, 0), [pathname]);
+  useEffect(() => { window.scrollTo(0, 0); }, [pathname]);
   return null;
 }
 
