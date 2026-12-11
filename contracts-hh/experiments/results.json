@@ -1,0 +1,80 @@
+{
+ "gas": {
+  "v1": {
+   "deploy": 2663584,
+   "create_1_milestones": 490046,
+   "create_3_milestones": 586218,
+   "create_5_milestones": 699551,
+   "donate_first": 217841,
+   "donate_repeat": 126086,
+   "donate_new_donor_no_note": 146322,
+   "request_release": 91047,
+   "vote": 82579,
+   "finalize_release": 83721,
+   "post_update": 123826,
+   "cancel": 66197,
+   "claim_refund": 69256
+  },
+  "v2": {
+   "deploy": 2787824,
+   "create_1_milestones": 490021,
+   "create_3_milestones": 586193,
+   "create_5_milestones": 699526,
+   "donate_first": 220179,
+   "donate_repeat": 128424,
+   "donate_new_donor_no_note": 148660,
+   "request_release": 91047,
+   "vote": 82623,
+   "finalize_release": 99296,
+   "withdraw": 45696,
+   "post_update": 123858,
+   "cancel": 66241,
+   "claim_refund": 69359
+  }
+ },
+ "fuzz": {
+  "campaigns": 100,
+  "actions": 6000,
+  "reverted": 5135,
+  "ok_by_action": {
+   "donate": 293,
+   "cancel": 67,
+   "refund": 83,
+   "request": 54,
+   "vote": 29,
+   "finalize": 36,
+   "time": 301,
+   "inactivity_cancel": 2
+  },
+  "checks": 6000,
+  "violations": 0,
+  "released_wei": "22800000000000000020",
+  "refunded_wei": "109872380952380953203",
+  "dust_wei": "5",
+  "contract_balance_wei": "2400000000000000165"
+ },
+ "lock_attack": {
+  "v1": {
+   "finalize_reverts": true,
+   "donor_can_cancel_for_inactivity": false,
+   "donor_refund_wei": "0",
+   "eth_locked_in_contract_wei": "2000000000000000000"
+  },
+  "v2": {
+   "finalize_reverts": false,
+   "donor_can_cancel_for_inactivity": true,
+   "donor_refund_wei": "1000000000000000000",
+   "eth_locked_in_contract_wei": "1000000000000000000"
+  }
+ },
+ "self_vote": {
+  "v1": {
+   "creator_address_could_donate": true,
+   "milestone_released_despite_majority_of_honest_donors_against": true
+  },
+  "v2": {
+   "creator_address_could_donate": false,
+   "milestone_released_despite_majority_of_honest_donors_against": true
+  }
+ }
+}
