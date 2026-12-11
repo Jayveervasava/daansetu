@@ -7,7 +7,7 @@ const DAY = 24 * 60 * 60;
 const VOTE = 3 * DAY;
 const IDLE = 30 * DAY;
 
-describe("DaanSetu", function () {
+describe("CryptoCrowdfunding", function () {
   let ds, creator, a, b, c;
 
   async function create(overrides = {}) {
@@ -28,7 +28,7 @@ describe("DaanSetu", function () {
 
   beforeEach(async () => {
     [creator, a, b, c] = await ethers.getSigners();
-    ds = await (await ethers.getContractFactory("DaanSetu")).deploy(VOTE, IDLE);
+    ds = await (await ethers.getContractFactory("CryptoCrowdfunding")).deploy(VOTE, IDLE);
   });
 
   it("creates a campaign whose goal is the sum of milestones", async () => {

@@ -24,7 +24,7 @@ export default function App() {
         <Header />
         {!CONTRACT_ADDRESS && (
           <div className="notice notice--warn wrap">
-            <strong>Contract not configured.</strong> Deploy DaanSetu to {CHAIN.name} and rebuild, or set VITE_CONTRACT_ADDRESS.
+            <strong>Contract not configured.</strong> Deploy Crypto Crowdfunding to {CHAIN.name} and rebuild, or set VITE_CONTRACT_ADDRESS.
           </div>
         )}
         <main>

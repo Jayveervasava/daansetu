@@ -13,9 +13,9 @@ export default function How() {
   const href = CONTRACT_ADDRESS ? explorerAddress(CONTRACT_ADDRESS) : "";
   return (
     <div className="wrap how">
-      <h1>How DaanSetu keeps donations honest</h1>
+      <h1>How Crypto Crowdfunding keeps donations honest</h1>
       <p className="lede">
-        Most crowdfunding asks you to trust that the money will be used well. DaanSetu replaces that trust with rules that run
+        Most crowdfunding asks you to trust that the money will be used well. Crypto Crowdfunding replaces that trust with rules that run
         on the blockchain, where no one, including us, can change them or move the money.
       </p>
       <ol className="steps">
@@ -47,7 +47,7 @@ export default function How() {
             "not deployed yet"
           )}
         </p>
-        <p>DaanSetu takes no platform fee. The only cost is the network's gas fee for each transaction.</p>
+        <p>Crypto Crowdfunding takes no platform fee. The only cost is the network's gas fee for each transaction.</p>
       </section>
       <p>
         <Link to="/" className="btn btn--haldi">

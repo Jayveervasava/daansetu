@@ -1,7 +1,7 @@
 {
  "gas": {
   "v1": {
-   "deploy": 2663584,
+   "deploy": 2663572,
    "create_1_milestones": 490046,
    "create_3_milestones": 586218,
    "create_5_milestones": 699551,

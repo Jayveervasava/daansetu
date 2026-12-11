@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.24;
 
-/// @title DaanSetu - milestone-escrow crowdfunding for social causes
+/// @title Crypto Crowdfunding - milestone-escrow crowdfunding for social causes
 /// @notice Donations are held by this contract, not sent to the creator.
 ///         The creator unlocks money one milestone at a time, and donors
 ///         (weighted by how much they gave) can block a release by voting
@@ -10,7 +10,7 @@ pragma solidity ^0.8.24;
 /// @dev V2 changes (Dec 2026): (1) pull payments - a creator that cannot receive ETH can no longer
 ///      freeze a vote and lock donor funds; (2) the creator's own address cannot donate (self-voting);
 ///      (3) optional quorum: a release needs yes+no weight >= quorumBps of the amount raised.
-contract DaanSetuV2 {
+contract CryptoCrowdfundingV2 {
     // ------------------------------------------------------------------
     // Types
     // ------------------------------------------------------------------

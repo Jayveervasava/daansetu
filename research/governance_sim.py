@@ -1,4 +1,4 @@
-"""Monte Carlo of DaanSetu's release vote under different rules (mirrors finalizeVote in the contracts).
+"""Monte Carlo of Crypto Crowdfunding's release vote under different rules (mirrors finalizeVote in the contracts).
 Rule 'v1': release unless no > yes (silence = consent).  Rule 'qXX': also needs yes+no >= XX% of raised.
 Donor contributions are log-normal; each donor votes with probability `turnout`.
 Honest milestone: voters approve with p=0.9.  Fraudulent milestone: voters reject with p=0.9.

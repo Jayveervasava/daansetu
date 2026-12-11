@@ -590,7 +590,7 @@
             "type": "uint32"
           }
         ],
-        "internalType": "struct DaanSetu.Campaign",
+        "internalType": "struct CryptoCrowdfunding.Campaign",
         "name": "",
         "type": "tuple"
       }
@@ -641,7 +641,7 @@
             "type": "string"
           }
         ],
-        "internalType": "struct DaanSetu.Donation[]",
+        "internalType": "struct CryptoCrowdfunding.Donation[]",
         "name": "page",
         "type": "tuple[]"
       }
@@ -672,7 +672,7 @@
             "type": "uint256"
           },
           {
-            "internalType": "enum DaanSetu.MilestoneState",
+            "internalType": "enum CryptoCrowdfunding.MilestoneState",
             "name": "state",
             "type": "uint8"
           },
@@ -697,7 +697,7 @@
             "type": "uint32"
           }
         ],
-        "internalType": "struct DaanSetu.Milestone[]",
+        "internalType": "struct CryptoCrowdfunding.Milestone[]",
         "name": "",
         "type": "tuple[]"
       }
@@ -728,7 +728,7 @@
             "type": "uint64"
           }
         ],
-        "internalType": "struct DaanSetu.Update[]",
+        "internalType": "struct CryptoCrowdfunding.Update[]",
         "name": "",
         "type": "tuple[]"
       }
@@ -863,7 +863,7 @@
     "name": "status",
     "outputs": [
       {
-        "internalType": "enum DaanSetu.Status",
+        "internalType": "enum CryptoCrowdfunding.Status",
         "name": "",
         "type": "uint8"
       }

@@ -1,5 +1,5 @@
 import { BrowserProvider, Contract, JsonRpcProvider } from "ethers";
-import abi from "../contracts/DaanSetu.abi.json";
+import abi from "../contracts/CryptoCrowdfunding.abi.json";
 import deployments from "../contracts/deployments.json";
 import { setChainTime } from "./format";
 

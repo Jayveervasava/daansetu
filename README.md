@@ -1,12 +1,12 @@
-# DaanSetu
+# Crypto Crowdfunding
 
 Crowdfunding for social causes where donations are held in a smart-contract escrow and released milestone by milestone, only when donors don't object.
 
 **The problem:** on normal crowdfunding sites, once you donate, the money goes straight to the organiser and you have no say in how it is used. If the goal is missed, refunds depend on the platform's goodwill.
 
-**What DaanSetu does differently:**
+**What Crypto Crowdfunding does differently:**
 
-| | Typical crowdfunding | DaanSetu |
+| | Typical crowdfunding | Crypto Crowdfunding |
 |---|---|---|
 | Where the money sits | Organiser's or platform's bank account | A public smart contract nobody can move money out of by hand |
 | When the organiser gets it | Immediately | One milestone at a time, after a donor vote |
@@ -33,10 +33,10 @@ Crowdfunding for social causes where donations are held in a smart-contract escr
 - **Hosting:** any static host: GitHub Pages (workflow included), Vercel or Netlify
 
 ```
-daansetu/
+crypto-crowdfunding/
 ├── contracts-hh/
-│   ├── contracts/DaanSetu.sol     the escrow contract
-│   ├── test/DaanSetu.test.js      10 unit tests
+│   ├── contracts/CryptoCrowdfunding.sol     the escrow contract
+│   ├── test/CryptoCrowdfunding.test.js      10 unit tests
 │   └── scripts/deploy.js, seed.js
 ├── web/
 │   └── src/
@@ -94,9 +94,9 @@ On Windows PowerShell, set env vars like this: `$env:VOTING_PERIOD_SECONDS=300; 
 
 **GitHub Pages (free, workflow included)**
 
-1. Create a new GitHub repo (e.g. `daansetu`) and push this whole folder, including the updated `web/src/contracts/deployments.json`.
+1. Create a new GitHub repo (e.g. `crypto-crowdfunding`) and push this whole folder, including the updated `web/src/contracts/deployments.json`.
 2. Repo → Settings → Pages → Source: **GitHub Actions**.
-3. Every push to `main` builds `web/` and publishes it at `https://<username>.github.io/daansetu/`.
+3. Every push to `main` builds `web/` and publishes it at `https://<username>.github.io/crypto-crowdfunding/`.
 
 **Vercel (alternative)**: import the repo, set *Root Directory* to `web`, framework *Vite*, and deploy.
 
@@ -137,7 +137,7 @@ MIT
 
 ## Research experiments (Dec 2026)
 
-`contracts-hh/contracts/DaanSetuV2.sol` fixes two problems found while testing the original contract:
+`contracts-hh/contracts/CryptoCrowdfundingV2.sol` fixes two problems found while testing the original contract:
 
 1. **Locked funds (fixed):** if the campaign creator is a contract that cannot receive ETH, `finalizeVote` in v1
    always reverts, the vote stays open forever and `cancelForInactivity` is blocked, so donor money is stuck.

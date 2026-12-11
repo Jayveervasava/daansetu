@@ -4,111 +4,111 @@
   "impact": "Medium",
   "confidence": "Medium",
   "file": "v1",
-  "description": "DaanSetu.createCampaign(string,string,string,string,uint64,string[],uint256[]).goal (contracts/DaanSetu.sol#151) is a local variable never initialized\n"
+  "description": "CryptoCrowdfunding.createCampaign(string,string,string,string,uint64,string[],uint256[]).goal (contracts/CryptoCrowdfunding.sol#151) is a local variable never initialized\n"
  },
  {
   "check": "uninitialized-local",
   "impact": "Medium",
   "confidence": "Medium",
   "file": "v2",
-  "description": "DaanSetuV2.createCampaign(string,string,string,string,uint64,string[],uint256[]).goal (contracts/DaanSetuV2.sol#171) is a local variable never initialized\n"
+  "description": "CryptoCrowdfundingV2.createCampaign(string,string,string,string,uint64,string[],uint256[]).goal (contracts/CryptoCrowdfundingV2.sol#171) is a local variable never initialized\n"
  },
  {
   "check": "timestamp",
   "impact": "Low",
   "confidence": "Medium",
   "file": "v1",
-  "description": "DaanSetu.finalizeVote(uint256) (contracts/DaanSetu.sol#247-269) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- block.timestamp < m.voteEnd (contracts/DaanSetu.sol#252)\n"
+  "description": "CryptoCrowdfunding.finalizeVote(uint256) (contracts/CryptoCrowdfunding.sol#247-269) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- block.timestamp < m.voteEnd (contracts/CryptoCrowdfunding.sol#252)\n"
  },
  {
   "check": "timestamp",
   "impact": "Low",
   "confidence": "Medium",
   "file": "v1",
-  "description": "DaanSetu.cancelForInactivity(uint256) (contracts/DaanSetu.sol#273-280) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- block.timestamp < c.lastActivity + inactivityPeriod (contracts/DaanSetu.sol#278)\n"
+  "description": "CryptoCrowdfunding.cancelForInactivity(uint256) (contracts/CryptoCrowdfunding.sol#273-280) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- block.timestamp < c.lastActivity + inactivityPeriod (contracts/CryptoCrowdfunding.sol#278)\n"
  },
  {
   "check": "timestamp",
   "impact": "Low",
   "confidence": "Medium",
   "file": "v1",
-  "description": "DaanSetu.vote(uint256,bool) (contracts/DaanSetu.sol#231-243) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- m.state != MilestoneState.Voting || block.timestamp >= m.voteEnd (contracts/DaanSetu.sol#236)\n"
+  "description": "CryptoCrowdfunding.vote(uint256,bool) (contracts/CryptoCrowdfunding.sol#231-243) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- m.state != MilestoneState.Voting || block.timestamp >= m.voteEnd (contracts/CryptoCrowdfunding.sol#236)\n"
  },
  {
   "check": "timestamp",
   "impact": "Low",
   "confidence": "Medium",
   "file": "v1",
-  "description": "DaanSetu.status(uint256) (contracts/DaanSetu.sol#295-303) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- block.timestamp >= c.deadline (contracts/DaanSetu.sol#301)\n"
+  "description": "CryptoCrowdfunding.status(uint256) (contracts/CryptoCrowdfunding.sol#295-303) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- block.timestamp >= c.deadline (contracts/CryptoCrowdfunding.sol#301)\n"
  },
  {
   "check": "timestamp",
   "impact": "Low",
   "confidence": "Medium",
   "file": "v1",
-  "description": "DaanSetu.createCampaign(string,string,string,string,uint64,string[],uint256[]) (contracts/DaanSetu.sol#134-175) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- deadline <= block.timestamp || deadline > block.timestamp + MAX_DURATION (contracts/DaanSetu.sol#148)\n"
+  "description": "CryptoCrowdfunding.createCampaign(string,string,string,string,uint64,string[],uint256[]) (contracts/CryptoCrowdfunding.sol#134-175) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- deadline <= block.timestamp || deadline > block.timestamp + MAX_DURATION (contracts/CryptoCrowdfunding.sol#148)\n"
  },
  {
   "check": "timestamp",
   "impact": "Low",
   "confidence": "Medium",
   "file": "v2",
-  "description": "DaanSetuV2.createCampaign(string,string,string,string,uint64,string[],uint256[]) (contracts/DaanSetuV2.sol#154-195) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- deadline <= block.timestamp || deadline > block.timestamp + MAX_DURATION (contracts/DaanSetuV2.sol#168)\n"
+  "description": "CryptoCrowdfundingV2.createCampaign(string,string,string,string,uint64,string[],uint256[]) (contracts/CryptoCrowdfundingV2.sol#154-195) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- deadline <= block.timestamp || deadline > block.timestamp + MAX_DURATION (contracts/CryptoCrowdfundingV2.sol#168)\n"
  },
  {
   "check": "timestamp",
   "impact": "Low",
   "confidence": "Medium",
   "file": "v2",
-  "description": "DaanSetuV2.finalizeVote(uint256) (contracts/DaanSetuV2.sol#268-290) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- block.timestamp < m.voteEnd (contracts/DaanSetuV2.sol#273)\n"
+  "description": "CryptoCrowdfundingV2.finalizeVote(uint256) (contracts/CryptoCrowdfundingV2.sol#268-290) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- block.timestamp < m.voteEnd (contracts/CryptoCrowdfundingV2.sol#273)\n"
  },
  {
   "check": "timestamp",
   "impact": "Low",
   "confidence": "Medium",
   "file": "v2",
-  "description": "DaanSetuV2.status(uint256) (contracts/DaanSetuV2.sol#316-324) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- block.timestamp >= c.deadline (contracts/DaanSetuV2.sol#322)\n"
+  "description": "CryptoCrowdfundingV2.status(uint256) (contracts/CryptoCrowdfundingV2.sol#316-324) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- block.timestamp >= c.deadline (contracts/CryptoCrowdfundingV2.sol#322)\n"
  },
  {
   "check": "timestamp",
   "impact": "Low",
   "confidence": "Medium",
   "file": "v2",
-  "description": "DaanSetuV2.cancelForInactivity(uint256) (contracts/DaanSetuV2.sol#294-301) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- block.timestamp < c.lastActivity + inactivityPeriod (contracts/DaanSetuV2.sol#299)\n"
+  "description": "CryptoCrowdfundingV2.cancelForInactivity(uint256) (contracts/CryptoCrowdfundingV2.sol#294-301) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- block.timestamp < c.lastActivity + inactivityPeriod (contracts/CryptoCrowdfundingV2.sol#299)\n"
  },
  {
   "check": "timestamp",
   "impact": "Low",
   "confidence": "Medium",
   "file": "v2",
-  "description": "DaanSetuV2.vote(uint256,bool) (contracts/DaanSetuV2.sol#252-264) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- m.state != MilestoneState.Voting || block.timestamp >= m.voteEnd (contracts/DaanSetuV2.sol#257)\n"
+  "description": "CryptoCrowdfundingV2.vote(uint256,bool) (contracts/CryptoCrowdfundingV2.sol#252-264) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- m.state != MilestoneState.Voting || block.timestamp >= m.voteEnd (contracts/CryptoCrowdfundingV2.sol#257)\n"
  },
  {
   "check": "low-level-calls",
   "impact": "Informational",
   "confidence": "High",
   "file": "v1",
-  "description": "Low level call in DaanSetu.finalizeVote(uint256) (contracts/DaanSetu.sol#247-269):\n\t- (ok,None) = c.creator.call{value: m.amount}() (contracts/DaanSetu.sol#267)\n"
+  "description": "Low level call in CryptoCrowdfunding.finalizeVote(uint256) (contracts/CryptoCrowdfunding.sol#247-269):\n\t- (ok,None) = c.creator.call{value: m.amount}() (contracts/CryptoCrowdfunding.sol#267)\n"
  },
  {
   "check": "low-level-calls",
   "impact": "Informational",
   "confidence": "High",
   "file": "v1",
-  "description": "Low level call in DaanSetu.claimRefund(uint256) (contracts/DaanSetu.sol#282-289):\n\t- (ok,None) = address(msg.sender).call{value: amount}() (contracts/DaanSetu.sol#287)\n"
+  "description": "Low level call in CryptoCrowdfunding.claimRefund(uint256) (contracts/CryptoCrowdfunding.sol#282-289):\n\t- (ok,None) = address(msg.sender).call{value: amount}() (contracts/CryptoCrowdfunding.sol#287)\n"
  },
  {
   "check": "low-level-calls",
   "impact": "Informational",
   "confidence": "High",
   "file": "v2",
-  "description": "Low level call in DaanSetuV2.claimRefund(uint256) (contracts/DaanSetuV2.sol#303-310):\n\t- (ok,None) = address(msg.sender).call{value: amount}() (contracts/DaanSetuV2.sol#308)\n"
+  "description": "Low level call in CryptoCrowdfundingV2.claimRefund(uint256) (contracts/CryptoCrowdfundingV2.sol#303-310):\n\t- (ok,None) = address(msg.sender).call{value: amount}() (contracts/CryptoCrowdfundingV2.sol#308)\n"
  },
  {
   "check": "low-level-calls",
   "impact": "Informational",
   "confidence": "High",
   "file": "v2",
-  "description": "Low level call in DaanSetuV2.withdraw() (contracts/DaanSetuV2.sol#139-146):\n\t- (ok,None) = address(msg.sender).call{value: amount}() (contracts/DaanSetuV2.sol#144)\n"
+  "description": "Low level call in CryptoCrowdfundingV2.withdraw() (contracts/CryptoCrowdfundingV2.sol#139-146):\n\t- (ok,None) = address(msg.sender).call{value: amount}() (contracts/CryptoCrowdfundingV2.sol#144)\n"
  }
 ]

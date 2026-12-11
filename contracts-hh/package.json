@@ -1,7 +1,7 @@
 {
-  "name": "daansetu-contracts",
+  "name": "crypto-crowdfunding-contracts",
   "version": "1.0.0",
-  "description": "DaanSetu smart contract (Hardhat)",
+  "description": "Crypto Crowdfunding smart contract (Hardhat)",
   "scripts": {
     "test": "hardhat test",
     "compile": "hardhat compile",

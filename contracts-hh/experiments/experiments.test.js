@@ -1,4 +1,4 @@
-// Research experiments for the DaanSetu paper. Run: npx hardhat test experiments/experiments.test.js
+// Research experiments for the CryptoCrowdfunding paper. Run: npx hardhat test experiments/experiments.test.js
 // Writes experiments/results.json (gas, invariant fuzzing, attack demonstrations).
 const { expect } = require("chai");
 const { ethers } = require("hardhat");
@@ -8,7 +8,7 @@ const OUT = {}; const E = (x) => ethers.parseEther(String(x));
 const VOTE = 3 * 86400, INACT = 30 * 86400;
 
 async function deploy(v2, quorum = 0) {
-  const F = await ethers.getContractFactory(v2 ? "DaanSetuV2" : "DaanSetu");
+  const F = await ethers.getContractFactory(v2 ? "CryptoCrowdfundingV2" : "CryptoCrowdfunding");
   return v2 ? F.deploy(VOTE, INACT, quorum) : F.deploy(VOTE, INACT);
 }
 async function mk(d, creator, n, per = 1) {
@@ -19,7 +19,7 @@ async function mk(d, creator, n, per = 1) {
 }
 const gas = async (p) => Number((await (await p).wait()).gasUsed);
 
-describe("DaanSetu research experiments", function () {
+describe("CryptoCrowdfunding research experiments", function () {
   this.timeout(600000);
 
   it("E1 gas cost of every action (v1 and v2)", async () => {

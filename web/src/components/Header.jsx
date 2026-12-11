@@ -5,7 +5,7 @@ import { short } from "../lib/format";
 
 export function Logo() {
   return (
-    <Link to="/" className="logo" aria-label="DaanSetu home">
+    <Link to="/" className="logo" aria-label="Crypto Crowdfunding home">
       <svg viewBox="0 0 40 24" width="40" height="24" aria-hidden="true">
         <path d="M2 18 Q20 2 38 18" fill="none" stroke="currentColor" strokeWidth="2.5" />
         <path d="M2 18h36" stroke="var(--haldi)" strokeWidth="3.5" />
@@ -14,7 +14,7 @@ export function Logo() {
         ))}
       </svg>
       <span>
-        Daan<b>Setu</b>
+        Crypto <b>Crowdfunding</b>
       </span>
     </Link>
   );

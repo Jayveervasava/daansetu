@@ -48,7 +48,7 @@ export default function Home() {
             The money moves only when the work does.
           </h1>
           <p className="lede">
-            On DaanSetu everything you give is held by a public smart contract. Creators unlock it one milestone at
+            On Crypto Crowdfunding everything you give is held by a public smart contract. Creators unlock it one milestone at
             a time, and donors can block a release they don't believe in. Miss the goal, and you take your money back.
           </p>
           <div className="hero__cta">
@@ -155,7 +155,7 @@ export default function Home() {
 export function SetupNotice({ error }) {
   return (
     <div className="notice notice--warn">
-      <strong>Can't read the DaanSetu contract.</strong>
+      <strong>Can't read the Crypto Crowdfunding contract.</strong>
       <p>
         Either the contract isn't deployed on {CHAIN.name} yet, or the network is unreachable. Deploy it with{" "}
         <code>npm run deploy:sepolia</code> in <code>contracts-hh</code>, then rebuild this site.

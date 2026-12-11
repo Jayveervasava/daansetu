@@ -52,7 +52,7 @@ async function main() {
   const dep = JSON.parse(fs.readFileSync(depFile, "utf8"))[chainId.toString()];
   if (!dep) throw new Error(`No deployment for chain ${chainId}. Run deploy.js first.`);
   const signers = await hre.ethers.getSigners();
-  const ds = await hre.ethers.getContractAt("DaanSetu", dep.address);
+  const ds = await hre.ethers.getContractAt("CryptoCrowdfunding", dep.address);
   const now = (await hre.ethers.provider.getBlock("latest")).timestamp;
   const local = chainId === 31337n;
 
