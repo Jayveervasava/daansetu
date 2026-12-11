@@ -133,3 +133,33 @@ Statuses: `Active` → `Funded` → `Completed`, or `Failed` (deadline missed) /
 ## License
 
 MIT
+
+
+## Research experiments (Dec 2026)
+
+`contracts-hh/contracts/DaanSetuV2.sol` fixes two problems found while testing the original contract:
+
+1. **Locked funds (fixed):** if the campaign creator is a contract that cannot receive ETH, `finalizeVote` in v1
+   always reverts, the vote stays open forever and `cancelForInactivity` is blocked, so donor money is stuck.
+   v2 uses pull payments (`withdraw()`), so donors can still recover what is not yet released.
+2. **Self-voting (partly fixed):** in v1 the creator can donate to their own campaign and outvote honest donors.
+   v2 blocks the creator's own address, but a second wallet still works; see `research/governance_sim.py`.
+   v2 also has an optional quorum (`quorumBps`, 0 = same as v1).
+
+Run: `cd contracts-hh && npm run experiments` (gas per action, 100 randomised campaigns /
+6,000 actions of invariant fuzzing with 0 violations, and both attack demos),
+then `python research/governance_sim.py && python research/figures.py`.
+Slither found no high-impact issue in either version (`contracts-hh/experiments/slither_summary.json`);
+the lock was found by testing, not by the static analyser.
+
+| Action | Gas v1 | Gas v2 |
+|---|---|---|
+| deploy | 2,663,584 | 2,787,824 |
+| create 3 milestones | 586,218 | 586,193 |
+| donate first | 217,841 | 220,179 |
+| donate repeat | 126,086 | 128,424 |
+| request release | 91,047 | 91,047 |
+| vote | 82,579 | 82,623 |
+| finalize release | 83,721 | 99,296 |
+| withdraw | n/a | 45,696 |
+| claim refund | 69,256 | 69,359 |
